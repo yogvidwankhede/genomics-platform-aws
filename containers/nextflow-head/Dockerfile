@@ -1,7 +1,7 @@
 # Nextflow head ("driver") job for AWS Batch.
 # Pipeline code and plugins are baked in: the job runs in private subnets with no internet, so
 # nothing may be downloaded at runtime (NXF_OFFLINE=true). Image tag = pipeline version.
-FROM nextflow/nextflow:26.10.7
+FROM nextflow/nextflow:26.10.8
 
 ARG NF_SCHEMA_VERSION=2.8.0
 ARG NF_AMAZON_VERSION=3.12.1
